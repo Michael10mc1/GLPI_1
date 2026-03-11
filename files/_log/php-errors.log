@@ -1,0 +1,79 @@
+[2026-03-05 23:11:13] glpi.CRITICAL:   *** Uncaught PHP Exception Symfony\Component\ErrorHandler\Error\FatalError: "Error: Maximum execution time of 30 seconds exceeded" at ClassLoader.php line 429
+  Backtrace :
+  .\vendor\composer\ClassLoader.php:429              
+
+[2026-03-05 23:11:14] glpi.WARNING:   *** Warning: Undefined array key "url_base" at Html.php line 608
+  Backtrace :
+  .\src\Html.php:608                                 
+  .\src\Glpi\Controller\ErrorController.php:182      Html::getBackUrl()
+  .\vendor\symfony\http-kernel\HttpKernel.php:181    Glpi\Controller\ErrorController->__invoke()
+  .\vendor\symfony\http-kernel\HttpKernel.php:76     Symfony\Component\HttpKernel\HttpKernel->handleRaw()
+  ...http-kernel\EventListener\ErrorListener.php:117 Symfony\Component\HttpKernel\HttpKernel->handle()
+  ...ymfony\event-dispatcher\EventDispatcher.php:260 Symfony\Component\HttpKernel\EventListener\ErrorListener->onKernelException()
+  ...ymfony\event-dispatcher\EventDispatcher.php:220 Symfony\Component\EventDispatcher\EventDispatcher::Symfony\Component\EventDispatcher\{closure}()
+  ...symfony\event-dispatcher\EventDispatcher.php:56 Symfony\Component\EventDispatcher\EventDispatcher->callListeners()
+  .\vendor\symfony\http-kernel\HttpKernel.php:239    Symfony\Component\EventDispatcher\EventDispatcher->dispatch()
+  .\vendor\symfony\http-kernel\HttpKernel.php:132    Symfony\Component\HttpKernel\HttpKernel->handleThrowable()
+  ...rnel\EventListener\DebugHandlersListener.php:84 Symfony\Component\HttpKernel\HttpKernel->terminateWithException()
+  ...ndor\symfony\error-handler\ErrorHandler.php:538 Symfony\Component\HttpKernel\EventListener\DebugHandlersListener::Symfony\Component\HttpKernel\EventListener\{closure}()
+  .\src\Glpi\Error\ErrorHandler.php:229              Symfony\Component\ErrorHandler\ErrorHandler->handleException()
+  ...ndor\symfony\error-handler\ErrorHandler.php:634 Glpi\Error\ErrorHandler->handleException()
+  :                                                  Symfony\Component\ErrorHandler\ErrorHandler::handleFatalError()
+
+[2026-03-06 20:23:17] glpi.WARNING:   *** Test logger
+[2026-03-11 20:59:39] glpi.WARNING:   *** Test logger
+[2026-03-11 21:05:44] glpi.CRITICAL:   *** Uncaught PHP Exception RuntimeException: "Unable to generate keys: error:80000002:system library::No such file or directory" at Server.php line 277
+  Backtrace :
+  .\src\Glpi\OAuth\Server.php:277                    
+  .\src\Glpi\OAuth\Server.php:254                    Glpi\OAuth\Server::doGenerateKeys()
+  .\src\Toolbox.php:2292                             Glpi\OAuth\Server::generateKeys()
+  .\src\Glpi\Controller\InstallController.php:87     Toolbox::createSchema()
+  ...ts\AsyncOperationProgressControllerTrait.php:83 Glpi\Controller\InstallController->Glpi\Controller\{closure}()
+  .\vendor\symfony\http-kernel\HttpKernel.php:101    Glpi\Controller\InstallController->Glpi\Controller\Traits\{closure}()
+  ...ymfony\http-foundation\StreamedResponse.php:106 Symfony\Component\HttpKernel\HttpKernel::Symfony\Component\HttpKernel\{closure}()
+  .\vendor\symfony\http-foundation\Response.php:423  Symfony\Component\HttpFoundation\StreamedResponse->sendContent()
+  .\src\Glpi\Kernel\Kernel.php:295                   Symfony\Component\HttpFoundation\Response->send()
+  .\public\index.php:73                              Glpi\Kernel\Kernel->sendResponse()
+  Previous: error:80000002:system library::No such file or directory
+  ...hine\safe\lib\Exceptions\OpensslException.php:9 
+  ...dingmachine\safe\generated\8.3\openssl.php:1086 Safe\Exceptions\OpensslException::createFromPhpError()
+  .\src\Glpi\OAuth\Server.php:275                    Safe\openssl_pkey_new()
+  .\src\Glpi\OAuth\Server.php:254                    Glpi\OAuth\Server::doGenerateKeys()
+  .\src\Toolbox.php:2292                             Glpi\OAuth\Server::generateKeys()
+  .\src\Glpi\Controller\InstallController.php:87     Toolbox::createSchema()
+  ...ts\AsyncOperationProgressControllerTrait.php:83 Glpi\Controller\InstallController->Glpi\Controller\{closure}()
+  .\vendor\symfony\http-kernel\HttpKernel.php:101    Glpi\Controller\InstallController->Glpi\Controller\Traits\{closure}()
+  ...ymfony\http-foundation\StreamedResponse.php:106 Symfony\Component\HttpKernel\HttpKernel::Symfony\Component\HttpKernel\{closure}()
+  .\vendor\symfony\http-foundation\Response.php:423  Symfony\Component\HttpFoundation\StreamedResponse->sendContent()
+  .\src\Glpi\Kernel\Kernel.php:295                   Symfony\Component\HttpFoundation\Response->send()
+  .\public\index.php:73                              Glpi\Kernel\Kernel->sendResponse()
+
+[2026-03-11 21:07:04] glpi.WARNING:   *** Test logger
+[2026-03-11 21:14:37] glpi.WARNING:   *** Test logger
+[2026-03-11 21:15:53] glpi.CRITICAL:   *** Uncaught PHP Exception RuntimeException: "Unable to generate keys: error:80000002:system library::No such file or directory" at Server.php line 277
+  Backtrace :
+  .\src\Glpi\OAuth\Server.php:277                    
+  .\src\Glpi\OAuth\Server.php:254                    Glpi\OAuth\Server::doGenerateKeys()
+  .\src\Toolbox.php:2292                             Glpi\OAuth\Server::generateKeys()
+  .\src\Glpi\Controller\InstallController.php:87     Toolbox::createSchema()
+  ...ts\AsyncOperationProgressControllerTrait.php:83 Glpi\Controller\InstallController->Glpi\Controller\{closure}()
+  .\vendor\symfony\http-kernel\HttpKernel.php:101    Glpi\Controller\InstallController->Glpi\Controller\Traits\{closure}()
+  ...ymfony\http-foundation\StreamedResponse.php:106 Symfony\Component\HttpKernel\HttpKernel::Symfony\Component\HttpKernel\{closure}()
+  .\vendor\symfony\http-foundation\Response.php:423  Symfony\Component\HttpFoundation\StreamedResponse->sendContent()
+  .\src\Glpi\Kernel\Kernel.php:295                   Symfony\Component\HttpFoundation\Response->send()
+  .\public\index.php:73                              Glpi\Kernel\Kernel->sendResponse()
+  Previous: error:80000002:system library::No such file or directory
+  ...hine\safe\lib\Exceptions\OpensslException.php:9 
+  ...dingmachine\safe\generated\8.3\openssl.php:1086 Safe\Exceptions\OpensslException::createFromPhpError()
+  .\src\Glpi\OAuth\Server.php:275                    Safe\openssl_pkey_new()
+  .\src\Glpi\OAuth\Server.php:254                    Glpi\OAuth\Server::doGenerateKeys()
+  .\src\Toolbox.php:2292                             Glpi\OAuth\Server::generateKeys()
+  .\src\Glpi\Controller\InstallController.php:87     Toolbox::createSchema()
+  ...ts\AsyncOperationProgressControllerTrait.php:83 Glpi\Controller\InstallController->Glpi\Controller\{closure}()
+  .\vendor\symfony\http-kernel\HttpKernel.php:101    Glpi\Controller\InstallController->Glpi\Controller\Traits\{closure}()
+  ...ymfony\http-foundation\StreamedResponse.php:106 Symfony\Component\HttpKernel\HttpKernel::Symfony\Component\HttpKernel\{closure}()
+  .\vendor\symfony\http-foundation\Response.php:423  Symfony\Component\HttpFoundation\StreamedResponse->sendContent()
+  .\src\Glpi\Kernel\Kernel.php:295                   Symfony\Component\HttpFoundation\Response->send()
+  .\public\index.php:73                              Glpi\Kernel\Kernel->sendResponse()
+
+[2026-03-11 21:39:17] glpi.WARNING:   *** Test logger
